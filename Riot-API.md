@@ -1,0 +1,1 @@
+link zur API-Doku: https://developer.riotgames.com/api-methods/
