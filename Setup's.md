@@ -5,6 +5,14 @@
 4. Rechtsklick -> configure -> convert to maven project
 5. Rechtsklick -> Run as.. -> Maven build -> Goals: clean install 
 
+Checkout new Branch
+
+1. Java view
+2. Repository -> Team -> switch to... -> other
+3. remote tracking -> select Branch
+4. checkout...
+5. create new local branch
+
 # Server
 1. Per Terminal in /target gehen
 2. java -jar leuphanytics-0.0.1-SNAPSHOT.jar
