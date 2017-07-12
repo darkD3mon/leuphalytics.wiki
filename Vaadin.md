@@ -1,1 +1,1 @@
-Hello Vaadin
+Information: Auf dieser Seite sollen Funktionen, die während der Arbeit mit Vaadin bekannt werden kurz dargestellt werden. Somit entsteht eine gute Übersicht für die anderen Mitglieder.
