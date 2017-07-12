@@ -1,1 +1,1 @@
-**Information: ** Auf dieser Seite sollen Funktionen, die während der Arbeit mit Spring genutzt werden, kurz erläutert werden. Somit hat jedes Mitglied eine Art "Tutorial" und muss nicht selbst die Funktionsweise austesten.
+**Information: **Auf dieser Seite sollen Funktionen, die während der Arbeit mit Spring genutzt werden, kurz erläutert werden. Somit hat jedes Mitglied eine Art "Tutorial" und muss nicht selbst die Funktionsweise austesten.
