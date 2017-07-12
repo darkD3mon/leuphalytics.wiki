@@ -9,3 +9,10 @@
 1. Per Terminal in /target gehen
 2. java -jar leuphanytics-0.0.1-SNAPSHOT.jar
 3. localhost:8080 aufrufen
+
+Alternative: 
+1. Eclipse Marketplace
+2. "Spring Tool" suchen
+3. Sprint Tools(aka Spring IDE...) installieren
+4. Project -> run as -> Sprint boot App 
+5. Localhost:8080 aufrufen
