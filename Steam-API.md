@@ -8,6 +8,9 @@ https://partner.steamgames.com/documentation/community_data
 # Bessere Doku-Übersicht
 http://steamwebapi.azurewebsites.net/
 
+# Steam-ID finder
+http://steamidfinder.com/lookup/SHEIX/
+
 # Sonstiges
 
 ### beste Übersicht pro Steam User
