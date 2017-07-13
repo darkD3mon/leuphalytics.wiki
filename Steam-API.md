@@ -14,7 +14,7 @@ http://steamidfinder.com/lookup/SHEIX/
 # Sonstiges
 
 ### beste Übersicht pro Steam User
-http://api.steampowered.com/ISteamUserStats/GetUserStatsForGame/v0002/?appid=730&key=xxx&steamid=SHEIX
+http://api.steampowered.com/ISteamUserStats/GetUserStatsForGame/v0002/?appid=730&key=xxx&steamid=76561198094030627
 
 ### User-Übersicht
 http://steamcommunity.com/id/SHEIX/?xml=1
