@@ -18,6 +18,13 @@ Checkout new Branch
 2. java -jar leuphanytics-0.0.1-SNAPSHOT.jar
 3. localhost:8080 aufrufen
 
+# Build Maven project Terminal
+Runs and starts the application:
+mvn clean package spring-boot:run
+
+Creates jar which can be shared
+mvn clean install
+
 Alternative: 
 1. Eclipse Marketplace
 2. "Spring Tool" suchen
