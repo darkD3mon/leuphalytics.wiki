@@ -9,3 +9,4 @@ Aufgaben dürfen nur von Verantwortlichen verschoben werden.
 
 https://www.youtube.com/watch?v=tnVKN25dIm8 (Spring & Vaadin Tutorial)
 https://vaadin.github.io/spring-tutorial/ (Spring boot & Vaadin)
+https://vaadin.com/blog/-/blogs/consuming-rest-services-from-java-applications
