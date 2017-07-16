@@ -15,4 +15,6 @@ Bsp: Letztes Match zu Account -> /lol/match/v3/matchlists/by-account/{accountId}
 
 # Statische Daten
 
+Champion Informationen, Item Informationen
+
 https://developer.riotgames.com/api-methods/#lol-static-data-v3
