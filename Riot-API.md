@@ -13,4 +13,6 @@ https://na.api.pvp.net/api/ + jeweilige Endung für API
 
 Bsp: Letztes Match zu Account -> /lol/match/v3/matchlists/by-account/{accountId}/recent
 
+# Statische Daten
+
 
