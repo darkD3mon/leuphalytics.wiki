@@ -8,8 +8,8 @@ Aufgaben dürfen nur von Verantwortlichen verschoben werden.
 ## Tutorials
 
 https://www.youtube.com/watch?v=tnVKN25dIm8 (Spring & Vaadin Tutorial)
--Änderungen der TodoList direkt beim auswählen direkt anzeigen lassen: 24:20
--ausgewählte Buttons löschen: 28:04
+* Änderungen der TodoList direkt beim auswählen direkt anzeigen lassen: 24:20
+* ausgewählte Buttons löschen: 28:04
 
 
 
