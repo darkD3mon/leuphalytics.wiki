@@ -4,7 +4,9 @@ link zur API-Doku: https://developer.riotgames.com/api-methods/
 
 ### Match (auch Matchliste)
 https://developer.riotgames.com/api-methods/#match-v3
-Wichtig für die meisten Statistiken: https://developer.riotgames.com/api-methods/#game-v1.3 
+
+###Wichtig für die meisten Statistiken:
+https://developer.riotgames.com/api-methods/#game-v1.3 
 Beispiel: https://euw.api.riotgames.com/api/lol/EUW/v1.3/game/by-summoner/44817753/recent?api_key=RGAPI-ce068453-5555-4c73-8769-c90864e19902
 
 /lol/match/v3/matchlists/by-account/{accountId}
