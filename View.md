@@ -1,8 +1,8 @@
 # General
 
-each "bigger" element should be implemented as function in UI-init method
-
-outsourcing via @Autowired
+* each "bigger" element should be implemented as function in UI-init method
+* outsourcing via @Autowired
+* always do "addComponent" for each element
 
 # LeuphalyticsUI
 
