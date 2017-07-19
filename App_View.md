@@ -19,7 +19,7 @@ first method overall
 vertical or horizontal
 
 
-##Jonas Mitschriften
+## Jonas Mitschriften
 https://www.youtube.com/watch?v=tnVKN25dIm8
 
 1. Spring initializer:
