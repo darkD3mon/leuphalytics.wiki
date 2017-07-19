@@ -11,32 +11,32 @@ initialization of UI with Vaadin
 
 https://www.youtube.com/watch?v=tnVKN25dIm8
 
-## Layout
+# Layout
  One layout per site.
   Layouts can be added to the main layout.
 
-# Vertical layout:
+## Vertical layout:
         Stacks all the elements on top of each other
 
         Example:
           VerticalLayout layout = new VerticalLayout();
           setContent(layout);
 
-# Horizontal layout:
+## Horizontal layout:
         Stacks all the elements next to each other;
 
         Example:
           HorizontalLayout layout = new HorizontalLayout();
           setContent(layout);
 
-# Center:
+## Center:
         Center the components:
 
         Example:
           layout.setDefaultComponentAlignment(Alignment.MIDDLE_CENTER);
 
-## Content:
-# SetContent():
+# Content:
+## SetContent():
         Everything we put into this will be displayed.
 
         Example:
@@ -45,7 +45,7 @@ https://www.youtube.com/watch?v=tnVKN25dIm8
           Add elements to layout:
             layout.addComponent(header);
 
-# addComponent():
+## addComponent():
         Add single UI Element, layouts to layout.
 
         Example:
@@ -56,63 +56,63 @@ https://www.youtube.com/watch?v=tnVKN25dIm8
           ...
           layout.addComponent(formLayout);
 
-# addComponents():
+## addComponents():
         Add multiple UI Elements, layouts to layout.
 
           Example:
             layout.addComponents(header, button1, text);
 
 
-## UI Elements:
+# UI Elements:
     UI Element Label setzen. Müssen immer dem Content hinzugefügt werden
 
-# Label
+## Label
 
         Example:
           Label header = new Label("Leuphalytics");
           header.addStyleName(ValoTheme.LABEL_H1);
           layout.addComponent(header);
 
-# TextField
+## TextField
 
         Example:
           TextField text = new TextField();
           layout.addComponent(text);
 
-# Button
+## Button
 
         Example:
           Button button1 = new Button("Hey boy");
           layout.addComponent(button1);
 
-## Styling:
+# Styling:
     Give Elements the style from the THEME:
 
         Example:
           header.addStyleName(ValoTheme.LABEL_H1);
           button1.addStyleName(ValoTheme.BUTTON_PRIMARY);
 
-# Set Spacing:
+## Set Spacing:
 
         Example:
           header.setSpacing(true);
 
-# Set Size:
+## Set Size:
 
         Example:
           header.setSizeUndefined();
 
-# Set width:
+## Set width:
 
         Example:
           layout.setWidth("80%");
 
-# Set Expand Ratio (how much will the element expand):
+## Set Expand Ratio (how much will the element expand):
 
         Example:
           layout.setExpandRatio(header, 1);
 
-# Set Icon for Element:
+## Set Icon for Element:
         button1.setIcon(FontAwesome.PLUS);
 
 
