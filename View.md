@@ -7,7 +7,7 @@
 # LeuphalyticsUI
 
 Base package
-Initialization of UI with Vaadin
+initialization of UI with Vaadin
 
 ## addDashboard
 calls getMatchListForUser
