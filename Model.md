@@ -1,5 +1,6 @@
 # General
-"logger" should be in each Spring class
+* "logger" should be in each Spring class
+
 
 # LeuphalyticsApplication
 
