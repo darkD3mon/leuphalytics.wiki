@@ -22,3 +22,7 @@ Bsp: Letztes Match zu Account -> /lol/match/v3/matchlists/by-account/{accountId}
 Champion Informationen, Item Informationen
 
 https://developer.riotgames.com/api-methods/#lol-static-data-v3
+
+## Statisch vs data dragon
+
+https://developer.riotgames.com/static-data.html
