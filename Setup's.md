@@ -32,7 +32,7 @@ mvn clean package spring-boot:run
 Creates jar which can be shared
 mvn clean install
 
-#Add RIOT API and OJDBC to Maven
+# Add RIOT API and OJDBC to Maven
 
 ## Riot Api Java
 Terminal:
