@@ -36,11 +36,11 @@ mvn clean install
 
 ## Riot Api Java
 Terminal:
-mvn install:install-file -DgroupId=com.github.rithms -DartifactId=riot-api-java -Dversion=3.9.0 -Dpackaging=jar -Dfile=riot-api-java-3.9.jar -DgeneratePom=true
+`mvn install:install-file -DgroupId=com.github.rithms -DartifactId=riot-api-java -Dversion=3.9.0 -Dpackaging=jar -Dfile=riot-api-java-3.9.jar -DgeneratePom=true`
 
 Pom.xml
-<dependency>
-			<groupId>com.github.rithms</groupId>
-			<artifactId>riot-api-java</artifactId>
-			<version>3.9.0</version>
-		</dependency>
+`<dependency>`
+			`<groupId>com.github.rithms</groupId>`
+			`<artifactId>riot-api-java</artifactId>`
+			`<version>3.9.0</version>`
+		`</dependency>`
