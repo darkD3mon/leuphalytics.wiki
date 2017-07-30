@@ -44,3 +44,6 @@ Pom.xml
 			`<artifactId>riot-api-java</artifactId>`
 			`<version>3.9.0</version>`
 		`</dependency>`
+
+## OJDBC 8
+mvn install:install-file -DgroupId=com.oracle -DartifactId=ojdbc8 -Dversion=12.2.0.1.0 -Dpackaging=jar -Dfile=ojdbc8.jar -DgeneratePom=true
