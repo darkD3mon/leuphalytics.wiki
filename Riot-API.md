@@ -1,6 +1,7 @@
 link zur RiotApi.jar :https://github.com/taycaldwell/riot-api-java/releases
 -> siehe Doku zum Projekt. VERSION 3.9.. verwenden und nicht 4.0!
 
+Bilder -> https://developer.riotgames.com/static-data.html
 
 link zur API-Doku: https://developer.riotgames.com/api-methods/
 
