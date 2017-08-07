@@ -30,3 +30,11 @@ https://developer.riotgames.com/api-methods/#lol-static-data-v3
 ## Statisch vs data dragon
 
 https://developer.riotgames.com/static-data.html
+
+## Bilder
+
+# Champion:
+http://ddragon.leagueoflegends.com/cdn/img/champion/splash/Aatrox_0.jpg
+
+# Summoner:
+http://ddragon.leagueoflegends.com/cdn/6.24.1/img/profileicon/588.png 
