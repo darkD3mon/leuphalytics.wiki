@@ -31,10 +31,10 @@ https://developer.riotgames.com/api-methods/#lol-static-data-v3
 
 https://developer.riotgames.com/static-data.html
 
-## Bilder
+# Bilder
 
-# Champion:
+## Champion:
 http://ddragon.leagueoflegends.com/cdn/img/champion/splash/Aatrox_0.jpg
 
-# Summoner:
+## Summoner:
 http://ddragon.leagueoflegends.com/cdn/6.24.1/img/profileicon/588.png 
