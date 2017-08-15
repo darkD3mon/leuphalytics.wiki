@@ -1,6 +1,7 @@
 ## Vaadin Themes
 
 * To get started on how Vaadin Themes work see: https://vaadin.com/docs/-/part/framework/themes/themes-overview.html
+* for detailed view of Vaadin Valo Theme(which we are using) see: https://vaadin.com/api/valo/
 
 * To work on Themes you have to edit files in src/main/webapp/VAADIN/themes/apptheme/...
 
